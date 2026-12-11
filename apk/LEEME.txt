@@ -1,0 +1,3 @@
+Coloca aquí app-debug.apk.
+Se copia automáticamente al ejecutar:  ./gradlew assembleDebug
+(origen: app/build/outputs/apk/debug/app-debug.apk)
