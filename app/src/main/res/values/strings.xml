@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FixITQ</string>
+    <string name="login_title">Iniciar sesión</string>
+    <string name="register_title">Crear cuenta</string>
+    <string name="hint_name">Nombre completo</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_login">Entrar</string>
+    <string name="btn_register">Registrarme</string>
+    <string name="btn_go_register">¿No tienes cuenta? Regístrate</string>
+    <string name="btn_go_login">Ya tengo cuenta</string>
+    <string name="error_invalid_name">Escribe tu nombre (mínimo 3 caracteres)</string>
+    <string name="error_invalid_email">Correo electrónico no válido</string>
+    <string name="error_invalid_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="my_reports">Incidencias</string>
+    <string name="all_reports_admin">Todas las incidencias (Mantenimiento)</string>
+    <string name="empty_list">Aún no hay incidencias reportadas</string>
+    <string name="action_logout">Cerrar sesión</string>
+    <string name="report_title">Nueva incidencia</string>
+    <string name="hint_title">Título (ej. Lámpara fundida)</string>
+    <string name="hint_description">Descripción del problema</string>
+    <string name="label_category">Categoría</string>
+    <string name="btn_take_photo">Tomar foto</string>
+    <string name="btn_get_location">Obtener ubicación</string>
+    <string name="btn_submit">Enviar reporte</string>
+    <string name="location_none">Ubicación: sin obtener</string>
+    <string name="location_fmt">Ubicación: %1$.5f, %2$.5f</string>
+    <string name="error_invalid_title">El título debe tener entre 5 y 80 caracteres</string>
+    <string name="error_invalid_description">La descripción debe tener entre 10 y 500 caracteres</string>
+    <string name="error_photo_required">Debes tomar una foto de la incidencia</string>
+    <string name="error_location_required">Debes obtener la ubicación GPS</string>
+    <string name="error_camera_denied">Se necesita el permiso de cámara</string>
+    <string name="error_location_denied">Se necesita el permiso de ubicación</string>
+    <string name="error_location_unavailable">No se pudo obtener la ubicación. Activa el GPS</string>
+    <string name="report_sent">Incidencia enviada correctamente</string>
+    <string name="detail_title">Detalle de incidencia</string>
+    <string name="btn_open_map">Ver en mapa</string>
+    <string name="admin_panel">Panel de Mantenimiento</string>
+    <string name="btn_update_status">Actualizar estado</string>
+    <string name="status_updated">Estado actualizado</string>
+    <string name="no_map_app">No hay una app de mapas instalada</string>
+    <string-array name="categories">
+        <item>Infraestructura</item>
+        <item>Electricidad</item>
+        <item>Plomería</item>
+        <item>Limpieza</item>
+        <item>Mobiliario</item>
+        <item>Seguridad</item>
+        <item>Otro</item>
+    </string-array>
+</resources>
